@@ -11,6 +11,7 @@ namespace OCA\Zammad\Tests\ContextChat;
 
 use OCA\Zammad\ContextChat\TicketImportService;
 use OCA\Zammad\Db\ImportedTicketMapper;
+use OCA\Zammad\Db\TicketContentMapper;
 use OCA\Zammad\Service\ZammadAPIService;
 use OCP\AppFramework\Utility\ITimeFactory;
 use OCP\BackgroundJob\IJobList;
@@ -39,6 +40,7 @@ class TicketImportServiceTest extends TestCase {
 			$api,
 			$this->createMock(IContentManager::class),
 			$this->createMock(ImportedTicketMapper::class),
+			$this->createMock(TicketContentMapper::class),
 			$this->createMock(ITimeFactory::class),
 			$this->createMock(LoggerInterface::class),
 		);
