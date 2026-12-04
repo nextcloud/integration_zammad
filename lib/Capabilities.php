@@ -14,6 +14,7 @@ use OCP\Capabilities\ICapability;
 
 /**
  * Lets API clients such as the Assistant find out that the ticket API exists.
+ * Whether the current user is connected is in {@see ConnectionCapabilities}.
  */
 class Capabilities implements ICapability {
 
