@@ -43,7 +43,7 @@ OC.L10N.register(
     "Enable unified search for tickets" : "Einheitliche Suche nach Tickets aktivieren",
     "Enable notifications for open tickets" : "Benachrichtigungen für offene Tickets aktivieren",
     "Enable navigation link" : "Navigations-Link aktivieren",
-    "Warning, everything you type in the search bar will be sent to your Zammad instance." : "Achtung, alles, was Sie in die Suchleiste eingeben, wird an Deine Zammad-Instanz gesendet.",
+    "Warning, everything you type in the search bar will be sent to your Zammad instance." : "Achtung, alles, was Sie in die Suchleiste eingeben, wird an Ihre Zammad-Instanz gesendet.",
     "No Zammad account connected" : "Kein Zammad-Konto verbunden",
     "Error connecting to Zammad" : "Fehler bei der Verbindung mit Zammad",
     "No Zammad notifications!" : "Keine Zammad-Benachrichtigungen!",
