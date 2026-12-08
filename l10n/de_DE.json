@@ -32,7 +32,7 @@
     "Incorrect access token" : "Zugriffstoken nicht korrekt",
     "Failed to save Zammad options" : "Zammad-Einstellungen konnten nicht gespeichert werden",
     "To create an access token yourself, go to the \"Token Access\" section of your Zammad profile page." : "Um selbst ein Zugriffstoken zu erstellen, gehen Sie zum Abschnitt \"Tokenzugriff\" auf Ihrer Zammad-Profilseite.",
-    "Create a \"Personal Access Token\" and give it \"TICKET -> AGENT\", \"ADMIN -> OBJECT\" and \"USER_PREFERENCES -> NOTIFICATIONS\" permissions." : "Erstellen Sie ein \"Persönliches Zugriffstoken\" und erteilen Sie ihm die Berechtigungen \"TICKET\" -> \"AGENT\", \"ADMIN\" -> \"OBJEKT\" und \"NUTZER_EINSTELLUNGEN\" -> \"BENACHRICHTIGUNGEN\".",
+    "Create a \"Personal Access Token\" and give it \"TICKET -> AGENT\", \"ADMIN -> OBJECT\" and \"USER_PREFERENCES -> NOTIFICATIONS\" permissions." : "Erstellen Sie ein \"Persönliches Zugriffstoken\" und erteilen Sie ihm die Berechtigungen \"TICKET -> AGENT\", \"ADMIN -> OBJECT\" und \"USER_PREFERENCES -> NOTIFICATIONS\".",
     "Access token" : "Zugriffstoken",
     "Zammad access token" : "Zammad Zugriffstoken",
     "Connect to Zammad" : "Mit Zammad verbinden",
