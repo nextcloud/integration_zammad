@@ -92,12 +92,16 @@
                     "integration_zammad": {
                         "type": "object",
                         "required": [
-                            "ticket_api"
+                            "ticket_api",
+                            "connected"
                         ],
                         "properties": {
                             "ticket_api": {
                                 "type": "integer",
                                 "format": "int64"
+                            },
+                            "connected": {
+                                "type": "boolean"
                             }
                         }
                     }
