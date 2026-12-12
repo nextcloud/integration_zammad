@@ -14,6 +14,7 @@ namespace OCA\Zammad\Controller;
 
 use DateTime;
 use OCA\Zammad\AppInfo\Application;
+use OCA\Zammad\AuditLog\Operation;
 use OCA\Zammad\ContextChat\TicketImportService;
 use OCA\Zammad\Reference\ZammadReferenceProvider;
 use OCA\Zammad\Service\ZammadAPIService;
@@ -25,6 +26,7 @@ use OCP\AppFramework\Http\Attribute\PasswordConfirmationRequired;
 use OCP\AppFramework\Http\DataResponse;
 use OCP\AppFramework\Http\RedirectResponse;
 use OCP\Config\IUserConfig;
+use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IAppConfig;
 use OCP\IL10N;
 use OCP\IRequest;
@@ -49,6 +51,7 @@ class ConfigController extends Controller {
 		private TicketImportService $importService,
 		private LoggerInterface $logger,
 		private ?string $userId,
+		private IEventDispatcher $eventDispatcher,
 	) {
 		parent::__construct($appName, $request);
 	}
@@ -100,6 +103,7 @@ class ConfigController extends Controller {
 				// running into the same error every few minutes
 				if (!isset($result['error'])) {
 					$this->updateContextChatSchedule(true);
+					$this->auditAccount(Operation::AccountConnected, 'User %s connected their Zammad account on %s');
 				}
 			} else {
 				$this->updateContextChatSchedule(false);
@@ -110,6 +114,7 @@ class ConfigController extends Controller {
 				$result = [
 					'user_name' => '',
 				];
+				$this->auditAccount(Operation::AccountDisconnected, 'User %s disconnected their Zammad account from %s');
 			}
 			$this->zammadReferenceProvider->invalidateUserCache($this->userId);
 			$this->userConfig->deleteUserConfig($this->userId, Application::APP_ID, 'refresh_token');
@@ -153,6 +158,11 @@ class ConfigController extends Controller {
 			} else {
 				$this->appConfig->setValueString(Application::APP_ID, $key, $value, lazy: true);
 			}
+		}
+		if ($values !== []) {
+			$this->eventDispatcher->dispatchTyped(Operation::OauthClientUpdated->event('Zammad OAuth client settings were changed: %s', [
+				'changedKeys' => implode(', ', array_keys($values)),
+			]));
 		}
 		return new DataResponse([]);
 	}
@@ -205,6 +215,7 @@ class ConfigController extends Controller {
 				if (!isset($userInfo['error'])) {
 					$this->updateContextChatSchedule(true);
 				}
+				$this->auditAccount(Operation::AccountConnected, 'User %s connected their Zammad account on %s');
 				return new RedirectResponse(
 					$this->urlGenerator->linkToRoute('settings.PersonalSettings.index', ['section' => 'connected-accounts'])
 					. '?zammadToken=success'
@@ -218,6 +229,16 @@ class ConfigController extends Controller {
 			$this->urlGenerator->linkToRoute('settings.PersonalSettings.index', ['section' => 'connected-accounts'])
 			. '?zammadToken=error&message=' . urlencode($result)
 		);
+	}
+
+	/**
+	 * Writes an account connection change of the current user with the Zammad URL to the admin audit log.
+	 */
+	private function auditAccount(Operation $operation, string $message): void {
+		$this->eventDispatcher->dispatchTyped($operation->event($message, [
+			'userId' => $this->userId,
+			'zammadUrl' => $this->zammadAPIService->getZammadUrl($this->userId),
+		]));
 	}
 
 	/**
