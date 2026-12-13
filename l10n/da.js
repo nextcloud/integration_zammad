@@ -10,7 +10,7 @@ OC.L10N.register(
     "The note has to have between 1 and %s characters." : "Noten skal være på mellem 1 og %s tegn.",
     "Ticket %1$s is number %2$s (\"%3$s\"), not number %4$s. Check that the note goes to the right ticket." : "Sag %1$s har nummer %2$s (\"%3$s\"), ikke nummer %4$s. Tjek, at noten skrives på den rigtige sag.",
     "This ticket link points to a different Zammad server than the one your account is connected to (%s)." : "Sagslinket peger på en anden Zammad-server end den, som din konto er forbundet til (%s).",
-    "Give a ticket ID or a ticket link like %s/#ticket/zoom/123." : "Angiv et sags-id eller et sagslink som %s/#ticket/zoom/123.",
+    "Give a ticket ID or a ticket link like %s/#ticket/zoom/123." : "Angiv et sags-ID eller et sagslink som %s/#ticket/zoom/123.",
     "Ticket %s does not exist, or your Zammad account has no access to it." : "Sag %s findes ikke, eller din Zammad-konto har ikke adgang til den.",
     "Your Zammad account is not allowed to search tickets." : "Din Zammad-konto har ikke tilladelse til at søge efter sager.",
     "Zammad could not run this search. Check the query and sort_by." : "Zammad kunne ikke udføre søgningen. Tjek forespørgslen og sort_by.",
