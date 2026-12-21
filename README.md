@@ -27,6 +27,16 @@ With this app and the [Context Agent](https://github.com/nextcloud/context_agent
 
 The same is available to other clients through the OCS API (`/ocs/v2.php/apps/integration_zammad/api/v1/tickets`, `.../ticket?ticket=<ID or link>` and `POST .../ticket/notes`), described in [openapi.json](openapi.json).
 
+## Audit log
+
+When the `admin_audit` app is enabled, these actions are written to the audit log. Tokens and OAuth client secrets are never logged, only the names of the changed settings.
+
+| Operation | Logged when |
+|---|---|
+| `integration_zammad.account.connected` | A user connects their Zammad account with a personal token or via OAuth |
+| `integration_zammad.account.disconnected` | A user disconnects their Zammad account |
+| `integration_zammad.oauth_client.updated` | An admin changes the Zammad OAuth client settings |
+
 ## **🛠️ State of maintenance**
 
 While there are many things that could be done to further improve this app, the app is currently maintained with **limited effort**. This means:
