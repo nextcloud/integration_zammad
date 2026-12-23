@@ -47,7 +47,7 @@
     "Failed to save Zammad options" : "No s'han pogut desar les opcions de Zammad",
     "To create an access token yourself, go to the \"Token Access\" section of your Zammad profile page." : "Per a crear vós mateix un testimoni d'accés, aneu a la secció «Token Access» de la pàgina del vostre perfil de Zammad.",
     "Create a \"Personal Access Token\" and give it \"TICKET -> AGENT\", \"ADMIN -> OBJECT\" and \"USER_PREFERENCES -> NOTIFICATIONS\" permissions." : "Creeu un «Personal Access Token» i doneu-li els permisos «TICKET -> AGENT», «ADMIN -> OBJECT» i «USER_PREFERENCES -> NOTIFICATIONS».",
-    "Access token" : "Testimoni d'aplicació",
+    "Access token" : "Testimoni d'accés",
     "Zammad access token" : "Testimoni d'accés de Zammad",
     "Connect to Zammad" : "Connectar-se a Zammad",
     "Connected as {user}" : "S'ha connectat com a {user}",

@@ -74,6 +74,6 @@ OC.L10N.register(
     "Subscription ends: {date}" : "Abonnement endet am: {date}",
     "Comments" : "Kommentare",
     "internal" : "Intern",
-    "Click to expand comment" : "Klicken, um den Kommentar zu erweitern"
+    "Click to expand comment" : "Klicken, um den Kommentar auszuklappen"
 },
 "nplurals=2; plural=(n != 1);");
