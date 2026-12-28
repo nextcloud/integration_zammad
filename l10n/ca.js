@@ -12,7 +12,7 @@ OC.L10N.register(
     "This ticket link points to a different Zammad server than the one your account is connected to (%s)." : "Aquest enllaç de petició apunta a un servidor de Zammad diferent d'aquell al qual està connectat el vostre compte (%s).",
     "Give a ticket ID or a ticket link like %s/#ticket/zoom/123." : "Indiqueu un ID de petició o un enllaç de petició com ara %s/#ticket/zoom/123.",
     "Ticket %s does not exist, or your Zammad account has no access to it." : "La petició %s no existeix o el vostre compte de Zammad no hi té accés.",
-    "Your Zammad account is not allowed to search tickets." : "El vostre compte de Zammad no té permís per cercar peticions.",
+    "Your Zammad account is not allowed to search tickets." : "El vostre compte de Zammad no té permís per a cercar peticions.",
     "Zammad could not run this search. Check the query and sort_by." : "Zammad no ha pogut executar aquesta cerca. Comproveu la consulta i sort_by.",
     "Zammad answered with error %s." : "Zammad ha respost amb l'error %s.",
     "Zammad could not be reached." : "No s'ha pogut accedir a Zammad.",
