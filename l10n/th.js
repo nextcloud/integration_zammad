@@ -24,7 +24,7 @@ OC.L10N.register(
     "closed %1$s" : "ปิดเมื่อ %1$s",
     "updated %1$s" : "อัปเดตเมื่อ %1$s",
     "Bad HTTP method" : "เมธอด HTTP ไม่ถูกต้อง",
-    "Bad credentials" : "ข้อมูลรับรองไม่ถูกต้อง",
+    "Bad credentials" : "ข้อมูลประจำตัวไม่ถูกต้อง",
     "Unexpected response from Zammad" : "ได้รับการตอบกลับที่ไม่คาดคิดจาก Zammad",
     "OAuth access token refused" : "โทเค็นการเข้าถึง OAuth ถูกปฏิเสธ",
     "Connected accounts" : "บัญชีที่เชื่อมต่อ",
