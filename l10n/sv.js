@@ -30,7 +30,7 @@ OC.L10N.register(
     "Connected accounts" : "Anslutna konton",
     "Zammad integration" : "Zammad-integrering",
     "Integration of Zammad user support/ticketing solution" : "Integrering med Zammads lösning för användarsupport och ärendehantering",
-    "Zammad integration provides a dashboard widget displaying your important notifications,\n\ta search provider for tickets and notifications for new open tickets." : "Zammad-integreringen tillhandahåller en widget på översikten som visar dina viktiga aviseringar, en sökleverantör för ärenden och aviseringar om nya öppna ärenden.",
+    "Zammad integration provides a dashboard widget displaying your important notifications,\n\ta search provider for tickets and notifications for new open tickets." : "Zammad-integreringen tillhandahåller en widget på instrumentpanelen som visar viktiga aviseringar,\n\ten sökleverantör för ärenden och aviseringar om nya öppna ärenden.",
     "Zammad admin options saved" : "Administratörsinställningarna för Zammad har sparats",
     "Failed to save Zammad admin options" : "Det gick inte att spara administratörsinställningarna för Zammad",
     "If you want to allow your Nextcloud users to use OAuth to authenticate to a Zammad instance, create an application in your Zammad admin settings and put the application ID (AppId) and secret below." : "Om du vill låta Nextcloud-användarna autentisera sig mot en Zammad-instans med OAuth skapar du en app i Zammads administrationsinställningar och anger appens ID (AppId) och hemlighet nedan.",
